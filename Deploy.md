@@ -1,6 +1,6 @@
 
 ```mermaid
-  graph LR;
+  graph BT;
       a[analyze] --> c[code];
       build -- failed --> a
       c --> pr[pull request]
