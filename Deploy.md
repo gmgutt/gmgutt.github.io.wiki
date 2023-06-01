@@ -9,8 +9,8 @@
       pr --> build{build}
       build -- success --> cr
       cr -- lgtm --> d1[deploy test]
-      d1 --> t1{test}
-      t1 -- problems identified --> a
+      d1 --> t1{validate<br/>and<br />verify}
+      t1 -- improvements identified --> a
       t1 -- pass --> d2[deploy production]
       
 ```
