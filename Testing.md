@@ -35,6 +35,7 @@ Focus
 - contract
 - consumer-driven contract
 - fuzzing
+- property
 
 TDD
 - test first
