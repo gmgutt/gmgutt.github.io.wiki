@@ -1,6 +1,6 @@
 Resources
 
-- Testing on the Toilet
+- Testing on the Toilet https://testing.googleblog.com/
 
 It depends
 - speed of feedback
@@ -21,6 +21,7 @@ Scope
 Focus
 - contract
 - consumer-driven contract
+- fuzzing
 
 TDD
 - x
