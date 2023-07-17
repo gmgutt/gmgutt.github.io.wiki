@@ -1,3 +1,6 @@
+# 2023.07.17
+- https://learn.microsoft.com/en-us/ef/core/testing/testing-without-the-database
+
 # 2023.07.10
 - web application factory testing requires CreateHostBuilder in Program https://github.com/dotnet/aspnetcore/issues/40361
 - dotnet webapi docs https://learn.microsoft.com/en-us/aspnet/core/fundamentals/apis?view=aspnetcore-6.0
