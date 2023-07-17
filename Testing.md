@@ -23,7 +23,7 @@ Focus
 - consumer-driven contract
 
 TDD
-- 
+- x
 
 Quis custodiet Ipsos custodes 
 - code coverage
