@@ -20,10 +20,13 @@ It depends
 ---
 ## Structure of a Test
 - arrange, act, assert
-- test behaviors 
+- verify behaviors 
 - one behavior per test
-  - at times erroneously interpreted as “single assert”
-- test the public interface
+  - at times (erroneously) interpreted as “single assert”
+- verify through the public interface
+
+- keep test code separate from production code
+- 
 
 ---
 ## Libraries
@@ -39,7 +42,8 @@ It depends
 ---
 ## Test Doubles
 
-
+- Mocks
+- Stubs
 
 ---
 ## What is a Unit?
