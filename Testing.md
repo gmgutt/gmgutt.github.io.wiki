@@ -47,41 +47,43 @@ It depends
 
 ---
 ## What is a Unit?
-- 
 
 ---
-Size
+### Size
 - small, one process
 - medium, one machine, multiple processes
 - large, multiple machines
 
-Scope
+### Scope
 - “unit”
 - “integration”
 - “system”
 - “end-to-end”
 - 
 
-Mix
+### Mix
 - pyramid 
 - ice cream cone
 - hourglass
 - trophy
 
-Focus
+---
+
+### Focus
 - contract
 - consumer-driven contract
 - fuzzing
 - property
 
-TDD
+### TDD
 - test first
 - BDD
  - gherkin, cucumber 
 
-Quis custodiet Ipsos custodes 
+### Quis custodiet Ipsos custodes 
 - code coverage
 - mutation tests  
 
+---
 Resources
 - Testing on the Toilet https://testing.googleblog.com/
