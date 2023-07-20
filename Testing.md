@@ -1,18 +1,51 @@
-Resources
+# Unit Testing
 
-- Testing on the Toilet https://testing.googleblog.com/
+---
+
+To ensure high quality software and prevent regressions, write and run unit tests to verify:
+- Public behavior
+- Quickly
+- Automatically
+- Hermetically
+- During build of deployable artifact
+
+---
+## Key Trade-offs
 
 It depends
 - speed of feedback
-- cost
+- cost of development
+- accuracy of results
 
-Structure
+---
+## Structure of a Test
 - arrange, act, assert
 - test behaviors 
 - one behavior per test
-- often interpreted as “single assert”
+  - at times erroneously interpreted as “single assert”
 - test the public interface
 
+---
+## Libraries
+- C#
+  - xUnit
+  - NUnit
+  - MSTest
+
+- Java
+  - Junit
+  - TestNG
+
+---
+## Test Doubles
+
+
+
+---
+## What is a Unit?
+- 
+
+---
 Size
 - small, one process
 - medium, one machine, multiple processes
@@ -45,3 +78,6 @@ TDD
 Quis custodiet Ipsos custodes 
 - code coverage
 - mutation tests  
+
+Resources
+- Testing on the Toilet https://testing.googleblog.com/
