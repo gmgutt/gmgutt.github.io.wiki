@@ -1,6 +1,7 @@
 # Unit Testing
 
 ---
+## BLOT
 
 To ensure high quality software and prevent regressions, write and run unit tests to verify:
 - Public behavior
@@ -68,6 +69,7 @@ It depends
 - trophy
 
 ---
+## Additional Topics
 
 ### Focus
 - contract
