@@ -11,6 +11,11 @@ To ensure high quality software and prevent regressions, write and run unit test
 - During build of deployable artifact
 
 ---
+## What is a Unit Test
+
+Good Question
+
+---
 ## Key Trade-offs
 
 It depends
