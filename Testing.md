@@ -50,8 +50,13 @@ It depends
 ## Test Doubles
 
 - Mocks
-- Stubs
+  - Can be viewed as a behavior verification double
 - Fakes
+  - Intended to encapsulate logic of real system
+- Stubs
+  - Provide 
+- Spies
+  - 
 
 ---
 ## What is a Unit?
