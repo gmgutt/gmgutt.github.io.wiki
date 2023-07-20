@@ -69,6 +69,8 @@ It depends
 - hourglass
 - trophy
 
+- https://martinfowler.com/articles/2021-test-shapes.html
+
 ---
 ## Additional Topics
 
@@ -90,3 +92,5 @@ It depends
 ---
 Resources
 - Testing on the Toilet https://testing.googleblog.com/
+- https://martinfowler.com/articles/practical-test-pyramid.html
+- https://abseil.io/resources/swe-book/html/toc.html
