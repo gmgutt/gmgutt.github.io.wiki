@@ -25,9 +25,8 @@ It depends
 - one behavior per test
   - at times (erroneously) interpreted as “single assert”
 - verify through the public interface
-
 - keep test code separate from production code
-- 
+
 
 ---
 ## Libraries
@@ -61,7 +60,6 @@ It depends
 - “integration”
 - “system”
 - “end-to-end”
-- 
 
 ### Mix
 - pyramid 
@@ -69,6 +67,7 @@ It depends
 - hourglass
 - trophy
 
+See for detail
 - https://martinfowler.com/articles/2021-test-shapes.html
 
 ---
