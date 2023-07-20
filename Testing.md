@@ -25,6 +25,8 @@ It depends
 - one behavior per test
   - at times (erroneously) interpreted as “single assert”
 - verify through the public interface
+- avoid logic
+- DAMP not DRY
 - keep test code separate from production code
 
 
@@ -89,7 +91,7 @@ See for detail
 - mutation tests  
 
 ---
-Resources
+## Resources
 - Testing on the Toilet https://testing.googleblog.com/
 - https://martinfowler.com/articles/practical-test-pyramid.html
 - https://abseil.io/resources/swe-book/html/toc.html
