@@ -45,6 +45,7 @@ It depends
 
 - Mocks
 - Stubs
+- Fakes
 
 ---
 ## What is a Unit?
