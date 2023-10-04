@@ -1,3 +1,7 @@
+# 2023.10.03
+- https://josef.codes/c-sharp-throttle-http-requests-concurrent/
+- https://learn.microsoft.com/en-us/dotnet/api/system.threading.semaphoreslim?view=net-7.0
+
 # 2023.07.24
 - https://github.com/markhobson/docker-maven-chrome/
 - https://github.com/cypress-io/cypress-docker-images/tree/master/browsers
