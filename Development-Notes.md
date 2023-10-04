@@ -1,4 +1,5 @@
 # 2023.10.03
+- Remember: dotnet doesn't inherently offer safety of a thread pool, can exhaust resources through async/await
 - https://josef.codes/c-sharp-throttle-http-requests-concurrent/
 - https://learn.microsoft.com/en-us/dotnet/api/system.threading.semaphoreslim?view=net-7.0
 
