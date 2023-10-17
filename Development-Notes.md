@@ -1,3 +1,9 @@
+# 2023.10.17
+- https://learn.microsoft.com/en-us/dotnet/core/project-sdk/msbuild-props#enforcecodestyleinbuild (can't make it do what I want)
+- `<Target Name="Format" BeforeTargets="PreBuildEvent">
+    <Exec Command="dotnet format --verbosity diagnostic" />
+  </Target>`
+
 # 2023.10.03
 - Remember: dotnet doesn't inherently offer safety of a thread pool, can exhaust resources through async/await
 - https://josef.codes/c-sharp-throttle-http-requests-concurrent/
