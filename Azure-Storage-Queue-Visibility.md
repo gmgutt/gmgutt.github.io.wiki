@@ -1,4 +1,10 @@
-`TimeNextVisible` shows as ~30 seconds after being popped off the queue.
+`TimeNextVisible` shows as ~30 seconds after being popped off the queue.  After the `TimeNextVisible` passes, a subsequent pop of messages off the queue will pick up again.
+
+Built-in Logic App trigger does **not** offer configuration for Next Visible Time (https://learn.microsoft.com/en-us/azure/logic-apps/connectors/built-in/reference/azurequeues/#when-messages-are-available-in-a-queue).
+
+Managed trigger **has** configuration for Visibility Timeout (https://learn.microsoft.com/en-us/connectors/azurequeues/#when-there-are-messages-in-a-queue-(v2)).  It is available as an "Advanced" parameter:
+
+![image](https://github.com/gmgutt/gmgutt.github.io/assets/76543240/0e74a42c-5d99-4083-bd08-6e0a52457573)
 
 ```json
 // Headers
