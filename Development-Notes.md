@@ -1,3 +1,6 @@
+# 2023.11.03
+- https://www.sqlskills.com/blogs/kimberly/when-did-sql-server-stop-putting-indexes-on-foreign-key-columns/
+
 # 2023.10.17
 - https://learn.microsoft.com/en-us/dotnet/core/project-sdk/msbuild-props#enforcecodestyleinbuild (can't make it do what I want)
 - `<Target Name="Format" BeforeTargets="PreBuildEvent">
