@@ -1,3 +1,6 @@
+# 2023.11.20
+- https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/verbatim
+
 # 2023.11.03
 - https://www.sqlskills.com/blogs/kimberly/when-did-sql-server-stop-putting-indexes-on-foreign-key-columns/
 
