@@ -1,3 +1,7 @@
+# 2023.12.05
+- Power BI online force visual refresh
+![image](https://github.com/gmgutt/gmgutt.github.io/assets/76543240/5a7aed35-044e-4a87-be49-c38e3bd4d017)
+
 # 2023.11.20
 - https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/verbatim
 
