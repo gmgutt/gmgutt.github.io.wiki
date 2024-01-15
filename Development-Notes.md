@@ -1,3 +1,6 @@
+# 2024.01.15
+- eicar test file: https://en.wikipedia.org/wiki/EICAR_test_file
+
 # 2024.01.11
 - https://learn.microsoft.com/en-us/azure/azure-sql/database/alerts-insights-configure-portal?view=azuresql
 
