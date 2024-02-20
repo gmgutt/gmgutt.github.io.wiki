@@ -2,6 +2,11 @@
 - https://github.com/microsoftgraph/msgraph-sdk-dotnet/issues/1746
 - https://docs.openrewrite.org
 
+# 2023.01.23
+- https://learn.microsoft.com/en-us/aspnet/core/fundamentals/middleware/?view=aspnetcore-8.0
+- https://learn.microsoft.com/en-us/aspnet/core/fundamentals/url-rewriting?view=aspnetcore-8.0
+- https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/fundamentals/url-rewriting/samples/6.x/SampleApp/Program.cs
+
 # 2024.01.15
 - eicar test file: https://en.wikipedia.org/wiki/EICAR_test_file
 
