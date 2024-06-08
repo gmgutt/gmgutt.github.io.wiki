@@ -1,3 +1,6 @@
+#2024.06.08
+- https://www.adp.com/spark/articles/2021/09/why-you-shouldnt-call-humans-resources.aspx
+
 # 2024.02.19
 - https://github.com/microsoftgraph/msgraph-sdk-dotnet/issues/1746
 - https://docs.openrewrite.org
