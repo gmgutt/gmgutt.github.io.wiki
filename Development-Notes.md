@@ -1,3 +1,6 @@
+# 2024.08.21
+- hibernate.query.in_clause_parameter_padding https://docs.jboss.org/hibernate/orm/5.4/userguide/html_single/Hibernate_User_Guide.html#configurations-query
+
 # 2024.06.08
 - https://www.adp.com/spark/articles/2021/09/why-you-shouldnt-call-humans-resources.aspx
 
