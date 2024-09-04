@@ -1,3 +1,7 @@
+# 2024.09.03
+- https://concourse-ci.org/pipelines.html
+- testing "BOK": https://istqb-main-web-prod.s3.amazonaws.com/media/documents/ISTQB_CTFL_Syllabus-v4.0.pdf
+
 # 2024.08.21
 - hibernate.query.in_clause_parameter_padding https://docs.jboss.org/hibernate/orm/5.4/userguide/html_single/Hibernate_User_Guide.html#configurations-query
 
