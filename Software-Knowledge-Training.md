@@ -13,9 +13,14 @@ API Design and API-First Development
 
 Automated Testing Patterns and Permutations
 - UI/End-to-End tests
+- fuzzing
 - Contract tests
-  - consumer-based, too
-- load testing
+  - consumer-based, too, i guess
+- volume testing
+  - stress
+  - performance
+  - breakpoint
+  - exhaustive scenario
 - ephemeral environments
 
 Performance Optimization
@@ -25,7 +30,8 @@ Performance Optimization
 
 Security and Hardening
 - OWASP
-- 
+- don't trust the client
+- static analysis tools
 
 Advanced DevOps (including Containerization)
 - oci?
