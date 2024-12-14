@@ -32,6 +32,7 @@ Advanced DevOps (including Containerization)
 - injecting config?
 - ci?
 - cd?
+- k8s?
 
 Observability and Go-Live Preparation
 - open telemetry
