@@ -21,8 +21,11 @@ Automated Testing Patterns and Permutations
 Performance Optimization
 - profiling
 - eliminate and minimize i/o
+- load balancers/reverse proxies
 
 Security and Hardening
+- OWASP
+- 
 
 Advanced DevOps (including Containerization)
 - oci?
@@ -31,9 +34,16 @@ Advanced DevOps (including Containerization)
 - cd?
 
 Observability and Go-Live Preparation
-
+- open telemetry
+- jaeger, new relic, dynatrace
 
 Data Integration and Data Science/Reporting
+- Log Shipping
+- Clustering
+- Read-only copies
+- Operational data stores
+- OLAP
+- BI tooling
 
 AI/ML integration
 
