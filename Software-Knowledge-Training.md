@@ -101,6 +101,36 @@ flowchart LR
 - static analysis tools
 
 # Advanced DevOps (including Containerization)
+```mermaid
+flowchart LR
+
+  a[App] --> lb[load balancer / <br/> reverse proxy / <br/> api gateway] --> api{{API <br/> oci}} --> b[(RDBMS)]
+  api --> b
+
+  apip{{API' <br/> oci}} --> b
+  apip --> b
+
+  lb --> apip
+
+  a --> lb
+  a --> lb
+  
+  e2e((UI/E2E tests)) -.-> a
+  apit((API tests)) -.-> api
+  apit -.-> api
+  apit -.-> api
+
+  api --> c[(redis?)]
+  apip --> c
+
+  subgraph kubernetes
+   api
+   apip
+   a
+   lb
+  end
+
+```
 - oci?
 - injecting config?
 - ci?
@@ -108,10 +138,92 @@ flowchart LR
 - k8s?
 
 # Observability and Go-Live Preparation
+```mermaid
+flowchart LR
+
+  a[App] --> lb[load balancer / <br/> reverse proxy / <br/> api gateway] --> api{{API <br/> oci}} --> b[(RDBMS)]
+  api --> b
+
+  apip{{API' <br/> oci}} --> b
+  apip --> b
+
+  lb --> apip
+
+  a --> lb
+  a --> lb
+  
+  e2e((UI/E2E tests)) -.-> a
+  apit((API tests)) -.-> api
+  apit -.-> api
+  apit -.-> api
+
+  api --> c[(redis?)]
+  apip --> c
+
+  j[jaeger]
+  j -.-> a
+  j -.-> api
+  j -.-> apip
+  j -.-> lb
+
+  subgraph kubernetes
+   api
+   apip
+   a
+   lb
+   j
+  end
+
+```
 - open telemetry
 - jaeger, new relic, dynatrace
 
 # Data Integration and Data Science/Reporting
+```mermaid
+flowchart LR
+
+  a[App] --> lb[load balancer / <br/> reverse proxy / <br/> api gateway] --> api{{API <br/> oci}} --> b[(RDBMS)]
+  api --> b
+
+  apip{{API' <br/> oci}} --> b
+  apip --> b
+
+  lb --> apip
+
+  a --> lb
+  a --> lb
+  
+  e2e((UI/E2E tests)) -.-> a
+  apit((API tests)) -.-> api
+  apit -.-> api
+  apit -.-> api
+
+  api --> c[(redis?)]
+  apip --> c
+
+  j[jaeger]
+  j -.-> a
+  j -.-> api
+  j -.-> apip
+  j -.-> lb
+
+  cdc -.-> ods[(copy)]
+  cdc -.-> k[/kafka topic/]
+  cdc -.-> b
+
+  dl[(data lake)]
+  fc[kafka reader] --> k
+  fc --> dl
+
+  subgraph kubernetes
+   api
+   apip
+   a
+   lb
+   j
+  end
+
+```
 - Log Shipping
 - Clustering
 - Read-only copies
@@ -119,7 +231,7 @@ flowchart LR
 - OLAP
 - BI tooling
 
-AI/ML integration
+# AI/ML integration
 
 
-Cloud Native Development
+# Cloud Native Development
