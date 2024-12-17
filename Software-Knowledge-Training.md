@@ -71,17 +71,24 @@ flowchart LR
 ```mermaid
 flowchart LR
 
-  a[App] --> api{{API}} --> b[(RDBMS)]
-  api --> c[(redis?)]
-
+  a[App] --> lb[load balancer / <br/> reverse proxy / <br/> api gateway] --> api{{API}} --> b[(RDBMS)]
   api --> b
-  a --> api
-  a --> api
+
+  apip{{API'}} --> b
+  apip --> b
+
+  lb --> apip
+
+  a --> lb
+  a --> lb
   
   e2e((UI/E2E tests)) -.-> a
   apit((API tests)) -.-> api
   apit -.-> api
   apit -.-> api
+
+  api --> c[(redis?)]
+  apip --> c
 
 ```
 - profiling
