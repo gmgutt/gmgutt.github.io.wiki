@@ -1,3 +1,6 @@
+# 2024.12.17
+- https://dotnet.microsoft.com/en-us/campaigns/dotnet-for-java-developers
+
 # 2024.09.03
 - https://concourse-ci.org/pipelines.html
 - testing "BOK": https://istqb-main-web-prod.s3.amazonaws.com/media/documents/ISTQB_CTFL_Syllabus-v4.0.pdf
