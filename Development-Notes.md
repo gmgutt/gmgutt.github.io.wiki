@@ -1,3 +1,6 @@
+# 2024.12.19
+- https://community.snowflake.com/s/article/How-to-connect-Power-BI-Desktop-to-Snowflake-using-OKTA-SSO
+
 # 2024.12.17
 - https://dotnet.microsoft.com/en-us/campaigns/dotnet-for-java-developers
 
