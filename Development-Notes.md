@@ -1,3 +1,6 @@
+# 2025.04.13
+- GitHub Actions starter workflows https://github.com/actions/starter-workflows/tree/main/deployments
+
 # 2024.12.19
 - https://community.snowflake.com/s/article/How-to-connect-Power-BI-Desktop-to-Snowflake-using-OKTA-SSO
 
