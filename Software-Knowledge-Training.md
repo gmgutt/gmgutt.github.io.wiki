@@ -94,6 +94,7 @@ flowchart LR
 - profiling
 - eliminate and minimize i/o
 - load balancers/reverse proxies
+- caches (redis?)
 
 # Security and Hardening
 - OWASP
