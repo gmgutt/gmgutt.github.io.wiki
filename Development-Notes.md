@@ -1,3 +1,6 @@
+# 2025.06.13
+- https://github.com/java-json-tools/json-patch or https://github.com/flipkart-incubator/zjsonpatch
+
 # 2025.04.13
 - GitHub Actions starter workflows https://github.com/actions/starter-workflows/tree/main/deployments
 
