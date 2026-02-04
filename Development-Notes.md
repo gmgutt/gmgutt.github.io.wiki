@@ -1,3 +1,6 @@
+# 2026.02.04
+- https://docs.spring.io/spring-security/reference/servlet/test/mockmvc/authentication.html
+
 # 2025.06.13
 - https://github.com/java-json-tools/json-patch or https://github.com/flipkart-incubator/zjsonpatch
 
