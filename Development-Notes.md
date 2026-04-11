@@ -1,3 +1,7 @@
+# 2026.04.10
+- https://kubernetes.io/docs/concepts/configuration/configmap/
+- 
+
 # 2026.02.04
 - https://docs.spring.io/spring-security/reference/servlet/test/mockmvc/authentication.html
 
