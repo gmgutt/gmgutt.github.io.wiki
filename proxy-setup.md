@@ -14,10 +14,10 @@ data:
       timeout client 1m
       timeout server 1m
     frontend db_frontend
-      bind *:3306  # Port to expose
+      bind *:1433  # Port to expose
       default_backend db_backend
     backend db_backend
-      server db-1-host mysql-service.default.svc.cluster.local:3306 check
+      server db-1-host mysql-service.default.svc.cluster.local:1433 check
 --
 apiVersion: apps/v1
 kind: Deployment
@@ -54,8 +54,8 @@ metadata:
 spec:
   type: LoadBalancer
   ports:
-  - port: 3306
-    targetPort: 3306
+  - port: 1433
+    targetPort: 1433
   selector:
     app: haproxy-db
 ```
