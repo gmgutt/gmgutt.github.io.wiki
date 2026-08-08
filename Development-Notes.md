@@ -1,6 +1,8 @@
+# 2026.08.08
+- https://www.scrum.org/resources/blog/whats-difference-between-product-manager-and-product-owner
+
 # 2026.04.10
 - https://kubernetes.io/docs/concepts/configuration/configmap/
-- 
 
 # 2026.02.04
 - https://docs.spring.io/spring-security/reference/servlet/test/mockmvc/authentication.html
