@@ -1,3 +1,6 @@
+# 2026.09.30
+- `docker run --rm -v /Users/gmgutt/code/liquibase-project:/liquibase-project liquibase/liquibase liquibase init project --project-dir=/liquibase-project --format=xml`
+
 # 2026.08.08
 - https://www.scrum.org/resources/blog/whats-difference-between-product-manager-and-product-owner
 
