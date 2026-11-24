@@ -34,6 +34,7 @@ flowchart LR
   - front-end UI
   - back-end API
 - SPA framework?
+- mobile?
 
 # Automated Testing Patterns and Permutations
 ```mermaid
